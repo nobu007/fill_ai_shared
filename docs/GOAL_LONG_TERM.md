@@ -21,7 +21,7 @@ Reuse `FAS-P1` while this purpose and consumer boundary remain the same. Reasses
 
 | Responsibility | Source | Current observed state | Remaining condition |
 | --- | --- | --- | --- |
-| Shared source and import surface | `README.md`; `src/` tree | Raw TypeScript/TSX is consumed by parent apps through `@/shared/*`. | Consumer changes must retain compatible imports or coordinate pointer and integration changes in the consumer repo. |
+| Shared source and import surface | `README.md`; repository-root `auth/`, `lib/`, `llm/`, `types/`, and `ui/` trees plus `config.ts` | Raw TypeScript/TSX is mounted by parent apps under their `src/shared` path and consumed through `@/shared/*`. | Consumer changes must retain compatible imports or coordinate pointer and integration changes in the consumer repo. |
 | Shared versus app-specific placement | `SHARED_MODULE_DESIGN.md` | Only code shared by both apps belongs here. | Confirm both-consumer use before adding or relocating shared modules. |
 | Development and delivery | `AUTOMATION.md` | Demand-driven development; app repos update submodule pointers after a push. | This repo does not trigger app deployments or pointer updates. |
 | Validation | `AUTOMATION.md`, `package.json` | `npx vitest run` is the declared standalone test command. | Changes to shared behavior require relevant tests and consumer-side integration where available. |
