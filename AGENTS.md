@@ -1,5 +1,16 @@
 # AGENTS.md — fill_ai_shared
 
+## Canonical plan and work handoff
+
+- Repository direction: [docs/GOAL_LONG_TERM.md](docs/GOAL_LONG_TERM.md)
+- Current ordered plan: [ORDER.md](ORDER.md)
+- Work IDs and acceptance: [MILESTONES.md](MILESTONES.md)
+- Current executable outcome and next action: [docs/GOAL.md](docs/GOAL.md)
+- Existing worker guidance: [docs/worker-instructions.md](docs/worker-instructions.md)
+- Dispatch guidance for the existing driver: [docs/DOT.md](docs/DOT.md)
+
+For each plan change, keep the single `docs/GOAL.md` Next Action linked to a ready Work ID in `MILESTONES.md`; do not start a Dot run from this documentation.
+
 > このファイルは **tas-autopilot** が kind=`product`（product）向けに自動生成した**運用規約の種**です。
 > 憲法・存在意義（`SYSTEM_CONSTITUTION.md` / `PURPOSE.md`）の**下位**。矛盾時は上位が優先され、本ファイルが修正されます。
 > 生成後は自由に編集してください（**再生成は行われません** — AGENTS.md が存在すれば上書きしません）。
