@@ -18,13 +18,13 @@ Worker guidance: [docs/worker-instructions.md](docs/worker-instructions.md).
 
 ## Work card
 
-### FAS-W01 | Verify and preserve the shared import contract
+### Work FAS-W01
 
 Status: ready
 Task: Check shared exports and existing tests against the documented `@/shared/*` import and submodule boundary.
 Acceptance: Record a concrete compatibility finding from the current exports and tests; any change remains backward-compatible, and required consumer integration evidence is left to its owning app repository.
 
-#### Work details
+### Work details: Verify and preserve the shared import contract
 
 - **Purpose**: keep common TypeScript/TSX source consumable by the existing app alias and submodule integration.
 - **Plan Ref**: `FAS-P1`

@@ -7,4 +7,4 @@ Preserve the backward-compatible shared TypeScript interface for the `fill_ai` a
 ## Next Action
 
 Check shared exports and existing tests against the documented `@/shared/*` import and submodule boundary, then record whether a specific compatibility change is evidenced.
-Milestone Work: [FAS-W01](../MILESTONES.md#fas-w01)
+Milestone Work: [FAS-W01](../MILESTONES.md#work-fas-w01)

@@ -10,7 +10,7 @@ Advance `FAS-P1`: keep the shared library's existing import and compatibility bo
 
 | Plan ID | Outcome | Work |
 | --- | --- | --- |
-| `FAS-P1` | Preserve the shared source interface and consumer ownership boundary. | [FAS-W01](MILESTONES.md#fas-w01) |
+| `FAS-P1` | Preserve the shared source interface and consumer ownership boundary. | [FAS-W01](MILESTONES.md#work-fas-w01) |
 
 ## Constraints
 

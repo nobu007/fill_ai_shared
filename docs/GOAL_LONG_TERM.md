@@ -13,7 +13,7 @@ Plan review: 2026-12-22. Basis: repository purpose and current source at `0ee56a
 
 | Plan ID | Business reference | Repository purpose | Plan node |
 | --- | --- | --- | --- |
-| `FAS-P1` | `none` (no business reference supplied; use repository purpose) | `fill_ai_shared` | Preserve a stable, backward-compatible shared TypeScript interface for both consumers; see [MILESTONES.md#fas-w01](../MILESTONES.md#fas-w01). |
+| `FAS-P1` | `none` (no business reference supplied; use repository purpose) | `fill_ai_shared` | Preserve a stable, backward-compatible shared TypeScript interface for both consumers; see [MILESTONES.md#work-fas-w01](../MILESTONES.md#work-fas-w01). |
 
 Reuse `FAS-P1` while this purpose and consumer boundary remain the same. Reassess only when the repository purpose, consumer set, or observed compatibility evidence changes. Do not record private business identifiers here.
 
