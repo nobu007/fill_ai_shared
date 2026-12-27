@@ -5,7 +5,7 @@ This file supplies work guidance to the repository's existing TAS dispatch path.
 ## Target
 
 - Plan: `FAS-P1` in [ORDER.md](../ORDER.md)
-- Work: `FAS-W01` in [MILESTONES.md](../MILESTONES.md#fas-w01)
+- Work: `FAS-W01` in [MILESTONES.md](../MILESTONES.md#work-fas-w01)
 - Current action: [docs/GOAL.md](GOAL.md)
 
 ## Constraints
