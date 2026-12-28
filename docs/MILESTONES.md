@@ -1,14 +1,14 @@
 # fill_ai_shared — Milestones and Work
 
 Plan basis: 2026-12-22 / `0ee56a9f14da903966b017ce7cc315629025db74`.
-Long-term direction: [docs/GOAL_LONG_TERM.md](docs/GOAL_LONG_TERM.md). Implementation and acceptance sources: `README.md`, `SHARED_MODULE_DESIGN.md`, `AUTOMATION.md`, and the existing tests.
-Worker guidance: [docs/worker-instructions.md](docs/worker-instructions.md).
+Long-term direction: [docs/GOAL_LONG_TERM.md](GOAL_LONG_TERM.md). Implementation and acceptance sources: `README.md`, `SHARED_MODULE_DESIGN.md`, `AUTOMATION.md`, and the existing tests.
+Worker guidance: [docs/worker-instructions.md](worker-instructions.md).
 
 ## Plan ID and Work ID
 
 | Plan ID | Plan node | Work IDs |
 | --- | --- | --- |
-| `FAS-P1` | [Preserve the shared source interface](docs/GOAL_LONG_TERM.md#plan-and-purpose-mapping) | `FAS-W01` |
+| `FAS-P1` | [Preserve the shared source interface](GOAL_LONG_TERM.md#plan-and-purpose-mapping) | `FAS-W01` |
 
 ## Milestone
 

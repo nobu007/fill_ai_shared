@@ -13,7 +13,7 @@ Plan review: 2026-12-22. Basis: repository purpose and current source at `0ee56a
 
 | Plan ID | Business reference | Repository purpose | Plan node |
 | --- | --- | --- | --- |
-| `FAS-P1` | `none` (no business reference supplied; use repository purpose) | `fill_ai_shared` | Preserve a stable, backward-compatible shared TypeScript interface for both consumers; see [MILESTONES.md#work-fas-w01](../MILESTONES.md#work-fas-w01). |
+| `FAS-P1` | `none` (no business reference supplied; use repository purpose) | `fill_ai_shared` | Preserve a stable, backward-compatible shared TypeScript interface for both consumers; see [MILESTONES.md#work-fas-w01](MILESTONES.md#work-fas-w01). |
 
 Reuse `FAS-P1` while this purpose and consumer boundary remain the same. Reassess only when the repository purpose, consumer set, or observed compatibility evidence changes. Do not record private business identifiers here.
 
@@ -33,4 +33,4 @@ Reuse `FAS-P1` while this purpose and consumer boundary remain the same. Reasses
 | Stable shared interface | Both consumers can continue using common source through the established alias and submodule boundary. | Shared export/API tests and, for consumer integration changes, the consumer's own result. | Actual consumer demand and compatible pointer updates. | A concrete shared-code request identifies affected exports or behavior. |
 | Controlled evolution | Shared changes remain useful to both apps without moving app-only behavior into this repository. | Placement rule, compatibility check, and consumer integration evidence. | Consumer-specific coordination remains owned by each app. | New shared capability is evidenced as needed by both consumers. |
 
-The current wave and actionable work are defined in [MILESTONES.md](../MILESTONES.md). Reuse completed evidence; replan only changed nodes and dependent work.
+The current wave and actionable work are defined in [MILESTONES.md](MILESTONES.md). Reuse completed evidence; replan only changed nodes and dependent work.
