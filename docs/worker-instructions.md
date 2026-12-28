@@ -2,13 +2,13 @@
 
 ## 任務と正本
 
-`fill_ai_shared` の `FAS-P1` に属する `FAS-W01` を、[MILESTONES.md](../MILESTONES.md#work-fas-w01) のTask・Acceptanceに従って進める。長期目的は[長期計画](GOAL_LONG_TERM.md)、短期順序は[ORDER.md](../ORDER.md)、現在の実行入口は[GOAL.md](GOAL.md)、既存dispatch向けの制約は[DOT.md](DOT.md)を正本とする。これらを再選択したり、本書で上書きしたりしない。
+`fill_ai_shared` の `FAS-P1` に属する `FAS-W01` を、[MILESTONES.md](MILESTONES.md#work-fas-w01) のTask・Acceptanceに従って進める。長期目的は[長期計画](GOAL_LONG_TERM.md)、短期順序は[ORDER.md](../ORDER.md)、現在の実行入口は[GOAL.md](GOAL.md)、既存dispatch向けの制約は[DOT.md](DOT.md)を正本とする。これらを再選択したり、本書で上書きしたりしない。
 
 ## 固定条件と権限
 
 - 共通ソースとその既存テストだけがこのrepoの責務。アプリ固有コード、サブモジュールpointer、統合検証は各consumer repoの責務。
 - `@/shared/*` の既存import面と後方互換性を保つ。実際の需要または再現できる互換性欠陥がなければ、推測でコードを変更しない。
-- 作業範囲・受入・検証は[MILESTONES.md](../MILESTONES.md#work-fas-w01)と[LOOP.md](../LOOP.md)に従う。通常の変更はrepoの設定済みTAS routeへ非draft PRで渡す。mergeはTASの担当。
+- 作業範囲・受入・検証は[MILESTONES.md](MILESTONES.md#work-fas-w01)と[LOOP.md](../LOOP.md)に従う。通常の変更はrepoの設定済みTAS routeへ非draft PRで渡す。mergeはTASの担当。
 - 事業参照はこの任務に提供されていない。リポジトリ目的から進め、事業IDや事業内容を作らない。
 - 新しいdriver、daemon、schedule、release、deployment、通知経路を追加しない。Dotを指示書だけで起動したことにしない。
 

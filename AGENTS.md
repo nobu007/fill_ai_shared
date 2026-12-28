@@ -4,12 +4,16 @@
 
 - Repository direction: [docs/GOAL_LONG_TERM.md](docs/GOAL_LONG_TERM.md)
 - Current ordered plan: [ORDER.md](ORDER.md)
-- Work IDs and acceptance: [MILESTONES.md](MILESTONES.md)
+- Work IDs and acceptance: [MILESTONES.md](docs/MILESTONES.md)
 - Current executable outcome and next action: [docs/GOAL.md](docs/GOAL.md)
 - Existing worker guidance: [docs/worker-instructions.md](docs/worker-instructions.md)
 - Dispatch guidance for the existing driver: [docs/DOT.md](docs/DOT.md)
 
-For each plan change, keep the single `docs/GOAL.md` Next Action linked to a ready Work ID in `MILESTONES.md`; do not start a Dot run from this documentation.
+For each plan change, keep the single `docs/GOAL.md` Next Action linked to a ready Work ID in `docs/MILESTONES.md`; do not start a Dot run from this documentation.
+
+## 共通リポジトリ標準への接続
+
+共通運用の仕組みは tas-repository-standard の registry/standards.yaml が正本であり、保守スキルは repository-standard-maintenance である。共有規則をここへ複製せず、正本を参照する。本リポジトリ固有の計画・受入・実行手順は [長期計画](docs/GOAL_LONG_TERM.md) / [短期計画](ORDER.md) / [MILESTONES](docs/MILESTONES.md) / [DOT](docs/DOT.md) が持つ。
 
 > このファイルは **tas-autopilot** が kind=`product`（product）向けに自動生成した**運用規約の種**です。
 > 憲法・存在意義（`SYSTEM_CONSTITUTION.md` / `PURPOSE.md`）の**下位**。矛盾時は上位が優先され、本ファイルが修正されます。
